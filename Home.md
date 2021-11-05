@@ -1,5 +1,5 @@
 Welcome to the ucvm_plotting wiki!
-[images/ucvm_plotting_logo.png]
+[[images/ucvm_plotting_logo.png]]
 
 * make_plots.py - A test script that generates a series of cross section plots for each supported model and one horizontal slice for cvmh
 
