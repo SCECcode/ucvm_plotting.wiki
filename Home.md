@@ -15,7 +15,7 @@ This script produces a plot for each cvm:
 <pre>
 ./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 0.05 -e 0.0 -d poisson -a s -c cs173h -o cs173h_poisson_map.png
 </pre>
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cs173h_poisson_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cs173h_poisson_map.png)
+[<img src="images/plots/make_plots/cs173h_poisson_map.png" width="300" height="300" />](images/plots/make_plots/cs173h_poisson_map.png)
 
 <pre>
 ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvmh -o cross-cvmh.png
