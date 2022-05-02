@@ -1,6 +1,6 @@
 UCVM_plotting repo now contains scripts for plotting ucvm results. Command in ucvm_plotting repo are listed here:
 
-== UCVM Plotting Utility Scripts ==
+## UCVM Plotting Utility Scripts
 * plot_compare_plot.py
 * plot_cross_section.py
 * plot_density_plot.py
@@ -19,7 +19,7 @@ UCVM_plotting repo now contains scripts for plotting ucvm results. Command in uc
 * run_depth.sh
 * run_test.sh
 
-== pycvm utilities list ==
+## pycvm utilities list
 utilities/pycvm/pycvm
 * basin_slice.py
 * common.py
@@ -37,5 +37,6 @@ utilities/pycvm/pycvm
 * vs30_etree_slice.py
 * vs30_slice.py
 
-== Plotting Cmd Syntax ==
+## Plotting Cmd Syntax
+Example of command syntax for a python plotting utility:
 * /project/maechlin_162/mei/ucvm_19_4/UCVM/utilities/view_png.py -f /project/maechlin_162/mei/ucvm_19_4/UCVM/utilities/gmt.png
