@@ -1,5 +1,5 @@
 ## [UCVM Plotting Home](https://github.com/sceccode/ucvm_plotting/wiki)
 * [How-to](How-to)
 * [UCVM Plotting Installation](Installation)
-* [Concepts](Concepts)
+* [Tutorials](Tutorials)
 * [Reference](Reference)
