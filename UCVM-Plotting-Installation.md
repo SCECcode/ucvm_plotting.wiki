@@ -1,7 +1,7 @@
 ## Instructions for Running on USC discovery
 
 1. create conda environment
-* conda create -n withPython2 python=2.7.15 scipy pip numpy matplotlib basemap basemap-data-hires
+* conda create -n Python2 python=2.7 scipy pip numpy matplotlib basemap basemap-data-hires
 
 1. building UCVM,
 * module load gcc/8.3.0 openmpi/4.0.2
