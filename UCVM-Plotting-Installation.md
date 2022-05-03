@@ -1,3 +1,6 @@
+## UCVM Plotting Installation
+UCVM plotting requires to pre-conditions. First, it requires an installation of UCVM. Second, it requires a python2 installation. These are available on USC Discovery cluster.
+
 ## Instructions for Running on USC discovery
 
 1. create conda environment
