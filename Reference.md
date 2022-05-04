@@ -323,5 +323,5 @@ utilities/pycvm/pycvm
 * vs30_slice.py
 
 ## Plotting Cmd Syntax
-Example of command syntax for a python plotting utility:
-* /project/maechlin_162/mei/ucvm_19_4/UCVM/utilities/view_png.py -f /project/maechlin_162/mei/ucvm_19_4/UCVM/utilities/gmt.png
+Example of command syntax for a python plotting utility, that will export to an X-window:
+* $UCVM_INSTALL_DIR/ucvm_plotting/view_png.py -f ~maechling/test_ucvm_plotting/gmt.png
