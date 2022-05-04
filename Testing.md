@@ -64,7 +64,7 @@ plot_compare_plot.py -x ${CWD}/${YLABEL}_data.bin -y ${CWD}/${YLABEL}_data.bin -
 </pre>
 
 ## depth_profile.sh
-
+<pre>
 #!/bin/bash
 
 if [ -z "$UCVM_INSTALL_PATH" ]; then
@@ -89,3 +89,4 @@ plot_depth_profile.py -s ${LAT},${LON} -b ${START_depth} -e ${END_depth} -d vs,v
 plot_depth_profile.py -s ${LAT},${LON} -b ${START_depth} -e ${END_depth} -d vs -v ${STEP} -c ${MODEL} -f ${CWD}/${LABEL}_matprops.json -o ${CWD}/${LABEL}_vs.png
 
 plot_depth_profile.py -H
+</pre>
