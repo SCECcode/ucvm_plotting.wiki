@@ -3,5 +3,6 @@
 2. [Installation](Installation)
    1. [UCVM plotting docker](https://github.com/sceccode/ucvm_plotting/wiki/ucvm_plotting_docker)
 3. [Examples](Examples)
+4. [Testing](Testing)
 4. [Tutorials](Tutorials)
 5. [Reference](Reference)
