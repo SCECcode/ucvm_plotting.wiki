@@ -1,3 +1,6 @@
+## UCVM Plotting Docker Images
+To simplify installation of ucvm with ucvm_plotting utilities, we have created ucvm_plotting_docker images. Users can export x-windows from these docker images running on their systems using the following directions.
+
 ##  How to Export Image from ucvm_Plotting Docker image
 <pre>
 xhost + 127.0.0.1
