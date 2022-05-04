@@ -5,24 +5,28 @@ The ucvm_plotting scripts are written in python2 and the conversion of these scr
 
 UCVM_plotting Python2 scripts will use the ucvm c-language executables, using the UCVM C API.
 
+The ucvm_plotting scripts have an additional complication in that they use X-windows to display the resulting plots. Ways to display x-windows on systems varies significantly by the system in use. The use of X-windows can be avoided by writing the UCVM plots to *.png files, then displaying the png files with appropriate (non x-windows) utilities.
+
 ## Overview of Installation
-1. Install UCVM on system. This includes installation of Python3
+1. Install Anaconda Python3 on yoru system
+1. Install UCVM on system.
 1. Install Python2 on the system
 1. Move to the UCVM binary directory and clone the ucvm_plotting repo
 1. Build ucvm_plotting
-1. activate 
+1. activate python2 environment with command # conda activate python2
+1. run plotting scripts
+1. conda deactivate python3 to return to the more standard python3 environment
 
 ## Adding Python2 to Python3 anaconda installation
 
 1. create conda environment
-* conda create -n Python2 python=2.7 scipy pip numpy matplotlib basemap basemap-data-hires
+* conda create -n python2 python=2.7 scipy pip numpy matplotlib basemap basemap-data-hires
 
 ## Building ucvm_plotting
-*    conda activate withPython2
-*    cd $UCVM_INSTALL_PATH/conf
-*    source ucvm_env.sh
-*    cd $TEST_UCVM_TARGET
+*    confirm installation has run source ucvm_env.sh so ucvm ENV paths are defined
+*    cd ucvm installation directory
 *    git clone https://github.com/SCECcode/ucvm_plotting.git
+*    conda activate python2
 *    cd ucvm_plotting
 *    ./run_depth.sh
 
