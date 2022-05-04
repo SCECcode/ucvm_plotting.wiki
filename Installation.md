@@ -29,13 +29,10 @@ The ucvm_plotting scripts have an additional complication in that they use X-win
 *    conda activate python2
 *    cd ucvm_plotting
 *    ./unpack-dist
+*    cd ucvm_plotting/examples
+*    ./run-tests
+
+The run-tests script provides good examples of how to create plots using command line parameters and output the results to png files.
 
 ## To Change back to python3 environment
-*    conda deactivate
-
-## test ucvm_plotting / get an allocation 
-*    cd $TEST_UCVM_TARGET/ucvm_plotting/examples
-*    salloc --ntasks=1 --time=02:00:00
-*    conda activate withPython2
-*    ./run-tests
 *    conda deactivate
