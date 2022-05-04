@@ -1,62 +1,23 @@
 ## UCVM Plotting Installation
 UCVM plotting requires to pre-conditions. First, it requires an installation of UCVM. Second, it requires a python2 installation. These are available on USC Discovery cluster.
 
-## Instructions for Running on USC discovery
+The ucvm_plotting scripts are written in python2 and the conversion of these scripts to Python3 has not been done yet. They make use of libraries such as basemap which may not be supported, so significant modification to the scripts are needed.
+
+UCVM_plotting Python2 scripts will use the ucvm c-language executables, using the UCVM C API.
+
+## Overview of Installation
+1. Install UCVM on system. This includes installation of Python3
+1. Install Python2 on the system
+1. Move to the UCVM binary directory and clone the ucvm_plotting repo
+1. Build ucvm_plotting
+1. activate 
+
+## Adding Python2 to Python3 anaconda installation
 
 1. create conda environment
 * conda create -n Python2 python=2.7 scipy pip numpy matplotlib basemap basemap-data-hires
 
-1. building UCVM,
-* module load gcc/8.3.0 openmpi/4.0.2
-* module load pmix/3.1.3
-* module load anaconda3
-* export LD_PRELOAD=/spack/apps/gcc/8.3.0/lib64/libstdc++.so.6
-* export TEST_UCVM_TARGET=/project/scec_608/mei/ucvm_19_4
-* export UCVM_SRC_PATH=$TEST_UCVM_TARGET/UCVM
-* export UCVM_INSTALL_PATH=$TEST_UCVM_TARGET/install
-* rm -rf $TEST_UCVM_TARGET 
-* mkdir $TEST_UCVM_TARGET
-* cd $TEST_UCVM_TARGET
-* git clone git@github.com:SCECcode/UCVMC.git -b toPython3 UCVM
-
-<pre>
-cd $UCVM_SRC_PATH/largefiles 
-./get_large_files.py << EOB
-y
-y
-n
-n
-y
-y
-y
-y
-n
-EOB
-
-cd $UCVM_SRC_PATH/largefiles; ./check_largefiles_md5.py
-cd $UCVM_SRC_PATH/largefiles; ./stage_large_files.py
-
-cd $UCVM_SRC_PATH
-./ucvm_setup.py -d -a << EOF &> ucvm_setup_install.log
-$UCVM_INSTALL_PATH
-EOF
-
-cd $UCVM_SRC_PATH;
-make runcheck &> ucvm_setup_make_check.log
-
-echo "..EXITING.."
-exit
-</pre>
-
-1. test UCVM
-*    rm -rf $UCVM_SRC_PATH
-*    cd $UCVM_INSTALL_PATH
-*    cd conf
-*    source ucvm_env.sh
-*    cd $UCVM_INSTALL_PATH/tests
-*    ./run-testing
-
-1. building ucvm_plotting
+## Building ucvm_plotting
 *    conda activate withPython2
 *    cd $UCVM_INSTALL_PATH/conf
 *    source ucvm_env.sh
