@@ -1,6 +1,5 @@
 ## [UCVM Plotting Home](https://github.com/sceccode/ucvm_plotting/wiki)
 1. [Installation](Installation)
-   1. [UCVM plotting docker](https://github.com/sceccode/ucvm_plotting/wiki/ucvm_plotting_docker)
 2. [Examples](Examples)
 3. [Testing](Testing)
 4. [Tutorials](Tutorials)
