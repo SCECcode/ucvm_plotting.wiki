@@ -1,6 +1,6 @@
 This python script works slightly differently than the others in the group. The script will take standard map boundaries, and discritize the region, and query ucvm and output a text file with ucvm query results. This can then be futher processed.
 
-</pre>
+<pre>
 ./plot_map_grid.py -b 30.5,-126.0 -u 42.5,-112.5 -s 1.00 -c cencal,cca,cvmsi -e 100.0 -o norcal_z10_map.txt
 </pre>
 
