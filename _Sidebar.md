@@ -6,3 +6,4 @@
    1. [plot_vs30_map](https://github.com/SCECcode/ucvm_plotting/wiki/plot_vs30_map)
    2. [plot_map_grid](https://github.com/SCECcode/ucvm_plotting/wiki/plot_map_grid)
 5. [Reference](Reference)
+   1. [colorscales](https://github.com/SCECcode/ucvm_plotting/wiki/colorscales)
